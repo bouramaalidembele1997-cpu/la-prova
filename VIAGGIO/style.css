@@ -1,0 +1,19 @@
+body{
+      
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0; 
+    padding: 0;
+    color: rgb(32, 31, 29);
+}
+ header{
+   background-color: rgb(37, 46, 46);
+    color: rgb(221, 252, 242);
+    padding: 20px 0;
+    text-align: center;
+    margin: 1%;
+    text-emphasis: none;
+    text-rendering: geometricPrecision;
+ }
+ .attractions{
+    list-style-type: none;
+ }
